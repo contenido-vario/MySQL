@@ -35,4 +35,5 @@ SELECT
 FROM 
   empleado
 WHERE 
-   MONTH(fecha_nacimiento) = @mes;
+   MONTH(fecha_nacimiento) = @mes OR
+   MONTH(fecha_contrato) = @mes;
